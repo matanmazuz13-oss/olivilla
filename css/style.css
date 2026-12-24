@@ -219,10 +219,10 @@ b{font-weight:700}
 .hero{position:relative;isolation:isolate;margin-top:var(--strip);height:calc(100svh - var(--strip));min-height:600px;overflow:hidden;color:#fff;background:#23262c;text-align:center}
 .hero .slides{position:absolute;inset:0;z-index:-1}
 .hero .slides img{object-position:50% 34%}
-.hero .slides::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(10,20,48,.6),rgba(12,24,56,.2) 34%,transparent 50%),linear-gradient(0deg,rgba(8,12,24,.8),rgba(8,12,24,.44) 24%,transparent 42%)}
-.hero h1{padding-top:clamp(74px,11svh,118px);font-size:min(21.500vw,46svh);line-height:.8;font-stretch:78%;letter-spacing:-.012em;white-space:nowrap;animation:wide 1.300s var(--ease)}
-@keyframes wide{from{font-stretch:100%;letter-spacing:.05em}}
-@media (prefers-reduced-motion:reduce){.hero h1{animation:none}}
+.hero .slides::after{content:"";position:absolute;inset:0;z-index:2147483647;pointer-events:none;background:linear-gradient(rgba(10,20,48,.6),rgba(12,24,56,.2) 34%,transparent 50%),linear-gradient(0deg,rgba(8,12,24,.8),rgba(8,12,24,.44) 24%,transparent 42%)}
+.hero h1{padding-top:clamp(84px,11.500svh,122px);font-size:16px;line-height:1;filter:drop-shadow(0 2px 1px rgba(5,12,32,.7)) drop-shadow(4px 9px 8px rgba(5,12,32,.5)) drop-shadow(10px 26px 30px rgba(5,12,32,.6))}
+.hero h1 svg{display:block;width:min(64vw,122svh);height:auto;margin-inline:auto;overflow:visible}
+.name-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .hero-t{position:absolute;inset-inline:16px;bottom:clamp(20px,3.400svh,34px)}
 .hero-t p{font-size:clamp(19px,1.700vw,25px);line-height:1.4;font-weight:500}
 .hero-act{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -352,7 +352,7 @@ b{font-weight:700}
   .brand{font-size:28px}
   .head .btn{padding-inline:17px;font-size:16px;min-height:44px}
   .hero{max-height:900px}
-  .hero h1{padding-top:92px;font-size:26vw;font-stretch:70%}
+  .hero h1{padding-top:104px}.hero h1 svg{width:min(87vw,122svh)}
   .hero .slides img{object-position:50% 50%}
   .hero-t{bottom:20px}
   .hero-act{justify-content:start;margin-inline-end:66px}.hero-act .btn.light{display:none}.hero-act .btn{flex:1}
